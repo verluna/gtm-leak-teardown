@@ -1,1 +1,3 @@
 {"id": "bd-001", "title": "Configure AI provider secret for gh-aw agentic workflows", "status": "done", "priority": 1, "depends_on": [], "notes": "Configured GEMINI_API_KEY in repo Actions secrets and switched gh-aw workflows to engine: gemini."}
+
+{"id": "bd-002", "title": "Add stdlib URL fetcher and multi-competitor Markdown leak scorecard CLI", "status": "in_progress", "priority": 1, "depends_on": ["bd-001"], "notes": "Adds fetcher.py, report.py, cli.py, and offline unit tests with scheme validation and 2 MB response cap."}

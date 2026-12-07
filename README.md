@@ -15,4 +15,10 @@ Deterministic + citation-grounded B2B conversion leak auditor. Built to diagnose
 ```bash
 pip install pytest
 pytest -v
+
+# Run a live competitive conversion leak teardown (stdlib-only)
+PYTHONPATH=src python3 -m gtm_leak_teardown.cli \
+  --target https://example.com/contact \
+  --competitor https://peer1.com/demo \
+  --out teardown.md
 ```
